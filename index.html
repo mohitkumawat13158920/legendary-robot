@@ -1,0 +1,1076 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical"
+        href="https://shoes-shop-india.netlify.app/">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <title>Document</title>
+</head>
+
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+        html{
+            scroll-behavior: smooth;
+        }
+
+        body{
+            text-align: center;
+            background-image: linear-gradient(120deg, #f6d365 0%, #fda085 100%);
+        }
+
+        #logo{
+            width: 22%;
+            animation: logo 3s;
+        }
+        #logo img{
+            width: 100%;
+            max-width: 250px;
+        }
+        
+        input{
+            width: 100%;
+            padding: 10px 14px;
+            background-color: white;
+            color: black;
+            border: none;
+            border-bottom: 4px solid brown;
+            outline: none;
+            border-radius: 5px 0 0 5px;
+            font-size: 15px;
+        }
+        button{
+            border: none;
+            border-radius: 0 5px 5px 0;
+            background-color: #f6bd69;
+            padding: 0 12.5px;
+            cursor: pointer;
+            border-bottom: 4px solid brown;
+        }
+        .swiper {
+            width: 100%;
+            height: auto;
+        }
+
+        .swiper-slide {
+            text-align: center;
+            background: #444;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+        }
+
+        .swiper-slide img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1265 / 265;
+            object-fit: fill;
+            display: block;
+        }
+        #shop{
+            padding: 30px 15px;
+        }
+        #shop h1,#shop h3,#shop .main-box{
+            margin-bottom: 20px;
+        }
+        #shop h1{
+            position: relative;
+            animation: text infinite 3s;
+        }
+        #shop h1::after{
+            content: "";
+            background: red;
+            position: absolute;
+            bottom: -5px;
+            right: 34.5%;
+            width: 0px;
+            height: 3px;
+            transition: 1s all;
+        }
+        #shop h1::before{
+            content: "";
+            background: white;
+            position: absolute;
+            bottom: -5px;
+            left: 34.5%;
+            width: 0px;
+            height: 3px;
+            transition: 1s all;
+        }
+        #shop h1:hover::after{
+            width: 15.5%;
+            /* height: 3px; */
+            transition: 1s all;
+        }
+        #shop h1:hover::before{
+            width: 15.5%;
+            /* height: 3px; */
+            transition: 1s all;
+        }
+        .main-box{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            width: 100%;
+        }
+        .box{
+            border: solid whitesmoke;
+            width: 22%;
+            margin: 10px 10px 20px 10px;
+            /* padding: 5px; */
+        }
+        .box img{
+            width: 100%;
+            /* height: 100%; */
+        }
+        .box .img1,.box .img2,.box .img3,.box .img4,.box .img5,.box .img6,.box .img7,.box .img8,.box .img9,.box .img10{
+            position: relative;
+
+        }
+        .box .img1::after{
+            content: "";
+            background-image: url(https://rukminim3.flixcart.com/image/1042/971/xif0q/shopsy-shoe/w/5/s/9-s-shopsy-multi-9-bacan-multi-grey-original-imah58y7jx7faerr.jpeg?q=60&crop=false);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img2::after{
+            content: "";
+            background-image: url(https://rukminim2.flixcart.com/image/1280/1280/xif0q/shoe/h/t/y/6-3vysgnsnkrs06-6-0-vyasol-multicolor-original-imahz4sjd6htsqnm.jpeg?q=90);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img3::after{
+            content: "";
+            background-image: url(https://rukminim2.flixcart.com/image/1280/1280/xif0q/shoe/o/s/5/7-fashion-sneakers-7-0-laxyash-white-original-imahgdpqhj6rxjbv.jpeg?q=90);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img4::after{
+            content: "";
+            background-image: url(https://rukminim2.flixcart.com/image/1280/1280/xif0q/shoe/s/r/w/6-men-s-canvas-sports-shoes-6-0-only-steps-green-original-imahm8fuuw27hyen.jpeg?q=90);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img5::after{
+            content: "";
+            background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgqxIgzT62D-3OoWmFEhKdCuxZCQ7Zj-K7PCA6dOFJLg&s=10);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img6::after{
+            content: "";
+            background-image: url(https://www.campusshoes.com/cdn/shop/files/LEVEL_LEVEL_WHT-L.GRY_2_05a665aa-5b73-48f1-a7ea-2ee7f9857fe7_900x.jpg?v=1757580207);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img7::after{
+            content: "";
+            background-image: url(https://m.media-amazon.com/images/I/611d5UiokvL._SY695_.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img8::after{
+            content: "";
+            background-image: url(https://img0.junaroad.com/uiproducts/21641136/zoom_0-1731410439.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img9::after{
+            content: "";
+            background-image: url(https://ajantashoes.com/cdn/shop/files/EG5013-Info.jpg?format=pjpg&v=1773637552&width=2000);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img10::after{
+            content: "";
+            background-image: url(https://m.media-amazon.com/images/I/61UPltA26QL._SY695_.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 0%;
+            height: 0%;
+            top: 0;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            position: absolute;
+        }
+        .box .img1:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img2:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img3:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img4:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img5:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img6:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img7:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img8:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img9:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box .img10:hover::after{
+            width: 100%;
+            height: 100%;
+            transition: 1s all;
+        }
+        .box button{
+            width: 75%;
+            background-color: red;
+            color: white;
+            font-weight: bold;
+            word-spacing: 6px;
+            letter-spacing: 1px;
+            margin: 10px;
+            padding: 10px;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            border-bottom: 5px solid white;
+            box-shadow:3px 3px 25px 3px  white;
+            animation: buynow infinite 5s;
+            transition: 3s all;
+        }
+        .box button:hover{
+            background-color: white;
+            color: red;
+            border-bottom: 5px solid red;
+        }
+        #about{
+            background-color: #ffffff24;
+            border: 1px solid wheat;
+            padding: 96px 0px;
+        }
+        #about .about-ul{
+            display: flex;
+            flex-wrap: wrap;
+            list-style-type: none;
+            justify-content: center;
+            width: 50%;
+            text-align: center;
+            margin: auto;
+        }
+        #about h1,#about h2,#about h3,#about p,#about div{
+            margin-bottom: 20px;
+        }
+        #about h1{
+            position: relative;
+            animation: text infinite 3s;
+        }
+        #about h1::after{
+            content: "";
+            background: red;
+            position: absolute;
+            bottom: -5px;
+            right: 37%;
+            width: 0px;
+            height: 3px;
+            transition: 1s all;
+        }
+        #about h1::before{
+            content: "";
+            background: white;
+            position: absolute;
+            bottom: -5px;
+            left: 37%;
+            width: 0px;
+            height: 3px;
+            transition: 1s all;
+        }
+        #about h1:hover::after{
+            width: 13.001%;
+            /* height: 3px; */
+            transition: 1s all;
+        }
+        #about h1:hover::before{
+            width: 13.001%;
+            /* height: 3px; */
+            transition: 1s all;
+        }
+        #about .about-ul li{
+            width: 23%;
+            margin: 5px;
+            border: none;
+            border-radius: 10px;
+            padding: 5px 14px;
+            background-color: #a52a2a7d;
+            color: white;
+        }
+        #Contact{
+            padding: 96px 32px;
+            text-align: start;
+            display: flex;
+            justify-content: start;
+            flex-wrap: wrap;
+        }
+        .contact-box{
+            width: 50%;
+        }
+        .contact-box h1,.contact-box h2,.contact-box ul,.contact-box li{
+            margin-bottom: 20px;
+        }
+        .contact-box img{
+            border-radius: 10%;
+            animation: img 3s;
+        }
+        .contact-list {
+            display: block;
+            width: 100%;
+            text-align: start;
+            font-size: 20px;
+        }
+        
+        .contact-list a {
+            color: white;
+            text-decoration: none;
+            word-break: break-word;
+        }
+        .contact-list li{
+            list-style-type: none;
+        }
+
+        .contact-list a:hover {
+            text-decoration: underline;
+        }
+        @keyframes logo{
+            0%{
+                transform: rotate3d(1,1,1,360deg);
+            }
+        }
+        @keyframes text{
+            0%{
+                color: brown;
+            }100%{
+                color: aqua;
+            }
+        }
+        @keyframes buynow{
+            0%{
+                background-color: red;
+                color: white;
+            }100%{
+                border-bottom: 5px solid red;
+                background-color: white;
+                color: red;
+            }
+        }
+        @keyframes img{
+            0%{
+                transform: translateX(+110%);
+            }100%{
+                transform: translateX(0);
+
+            }
+        }
+        
+        @media (min-width: 100px) and (max-width :576px){
+            #header{
+                display: flex;
+                flex-wrap: wrap;
+                /* width: 100%; */
+                background-color: #8f2929ed;
+                /* font-size: x-large; */
+                padding: 10px 3%;
+                border-radius: 0px 0px 9px 9px;
+                border-bottom: 3px solid white;
+                align-items: center;
+                text-align: center;
+                justify-content: space-between;
+                position: sticky;
+                top: 0px;
+                z-index: 100;
+                gap: 20px;
+                /* right: 0px; */
+                /* left: 0px; */
+            }
+            #logo{
+                width: 30%;
+                margin: auto;
+            }
+            #logo img{
+                width: 100%;
+                max-width: 250px;
+                /* border-radius: 50%; */
+            }
+            .search-box{
+                display: flex;
+                height: auto;
+                margin: auto;
+                margin-bottom: 10px;
+            }
+            
+            input{
+                width: 100%;
+                padding: 10px 14px;
+                border: none;
+                border-bottom: 4px solid brown;
+                outline: none;
+                border-radius: 5px 0 0 5px;
+                font-size: 15px;
+            }
+            button{
+                border: none;
+                border-radius: 0 5px 5px 0;
+                background-color: #f6bd69;
+                padding: 0 18px;
+                cursor: pointer;
+                font-size: 20px;
+                border-bottom: 4px solid brown;
+            }
+            
+            #home {
+                margin: auto;
+                width: 75%;
+            }
+            #home #menu-part{
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                align-items: center;
+                list-style: none;
+                /* gap: 10px; */
+                margin: 0;
+            }
+            #home #menu-part li{
+                width: 45%;
+                margin: 5px;
+            }
+            #home #menu-part li:hover{
+                background-color: #ffffff4a;
+                color: white;
+                /* border-radius: 5px; */
+            }
+            #home #menu-part li a {
+                color: wheat;
+                /* font-weight: 700; */
+            }
+            #home a:hover {
+                color: white;
+                background-color: brown;
+                border-radius: 5px;
+                
+            }
+            .box{
+                border: solid whitesmoke;
+                width: 90%;
+                margin: 10px 10px 20px 10px;
+                /* padding: 5px; */
+            }
+            #about .about-ul{
+                width: 95%;
+            }
+            #about .about-ul li{
+                width: 95%;
+                margin: 5px;
+                border: none;
+                border-radius: 10px;
+                padding: 5px 14px;
+                background-color: #a52a2a7d;
+                color: white;
+            }
+            .contact-box{
+                width: 100%;
+                text-align: center;
+            }
+            .contact-box img{
+                border-radius: 10%;
+                width: 100%;
+            }
+            /* #home #menu-part li{
+            width: 30%;
+            padding: 8px 12px;
+            margin: 0px;
+        } */
+        }
+        
+        @media (min-width: 577px) and (max-width :776px){
+            .box{
+                border: solid whitesmoke;
+                width: 45%;
+                margin: 10px 10px 20px 10px;
+                /* padding: 5px; */
+            }
+            #about .about-ul li{
+                margin: 5px;
+                width: 36%;
+                border: none;
+                border-radius: 10px;
+                padding: 5px 14px;
+                background-color: #a52a2a7d;
+                color: white;
+            }
+            .contact-box{
+                width: 85%;
+                text-align: center;
+            }
+            #home #menu-part li{
+                padding: 8px 12px;
+                width: 30%;
+                margin: 5px;
+            }
+        }
+        
+        @media (min-width: 777px) and (max-width :976px){
+            #home #menu-part li{
+                padding: 8px 12px;
+                width: 19%;
+                margin: 0px;
+            }
+            .box{
+                width: 30%;
+                margin: 10px 10px 20px 10px;
+                /* padding: 5px; */
+                border: solid whitesmoke;
+            }
+            #about .about-ul li{
+                width: 23%;
+                margin: 5px;
+                border: none;
+                border-radius: 10px;
+                padding: 5px 14px;
+                background-color: #a52a2a7d;
+                color: white;
+            }
+            .contact-box{
+                width: 40%;
+                /* align-items: center; */
+                text-align: center;
+            }
+        }
+            
+        
+
+    </style>
+    
+<body>
+    <nav class="navbar sticky-top navbar-dark" style="background-color: #6c757d;border-radius: 0px 0px 9px 9px;border-bottom: 3px solid white;padding: 10px 3%;">
+  <div class="container-fluid">
+    <div id="logo">
+          <img style="width: 200px;" src="image.png" alt="">
+    </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#home">HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#shop">SHOP</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#about">ABOUT</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" href="#Contact">CONTACT</a>
+        </li>
+      </ul>
+      <form class="d-flex">
+        <input class="form-control me-0" type="search" placeholder="Search" aria-label="Search">
+        <button class="btn btn-primary" type="submit">🔍</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+    <div class="swiper mySwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+            <img src="banner1.png" alt="">
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRUT1oSWYvCK9g3yZDuh5O6VfCjlRfH-Er6ud22K6VOQ&s=10" alt=""> -->
+        </div>
+        <div class="swiper-slide">
+            <img src="banner.png" alt="">
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRL1UkwADJIeiKPVqhgFDTYuxNA7HORPyce711bt5JAtw&s=10" alt=""> -->
+        </div>
+        <div class="swiper-slide">
+            <img src="banner2.png" alt="">
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXMIt1mJEJPFltEehRco8-Q1bw_CEjgDt9AHkoHV49EQ&s=10" alt=""> -->
+        </div>
+        <div class="swiper-slide">
+            <img src="banner3.png" alt="">
+            <!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwku1xJdjhhkqFhqSUeMaKMhnvVWopLHV2uTi7SwjFYQ&s=10" alt=""> -->
+        </div>
+        <!-- <div class="swiper-slide">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRoRnCA1bhELBdYw8fZf0w2ySArg_WLHL6tUAoF2Oj8cw&s=10" alt="">
+        </div> -->
+      </div>
+      <div class="swiper-button-next"></div>
+      <div class="swiper-button-prev"></div>
+    </div>
+
+     <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+     <script>
+      var swiper = new Swiper('.mySwiper', {
+        loop : true ,
+        autoplay : true ,
+        navigation: {
+          nextEl: '.swiper-button-next',
+          prevEl: '.swiper-button-prev',
+        },
+      });
+      </script>
+
+    <main>
+        
+        <section id="shop">
+            <h1 style="color: brown;">MK Shoes Shop India</h1>
+            
+            <h3>Welcome to my shoe shop</h3>
+            
+            <div class="main-box">
+                
+                <div class="box">
+                    
+                    <a href="./fashionable-sneaker-shoes.html">
+                        <div class="img1">
+                            <img
+                            src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSKH01NngcIvbHplD-xl8oUHh9udwtpq0FpleYHRuhuUn5nVze90nTA8VAosNg6XLixNn3C14pm0GmvDslyTY9zKJzh3_apZ5s7RbxudzR5bH2N1nXo9CuNRw&usqp=CAc"
+                            alt="Fashionable sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Latest New Stylish Trending THS Casual Printed Sneaker.html">
+                        <div class="img2">
+                            <img
+                            src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQbPdA0ovjl9gMULy0BVKes_BeEUU2EWqUG4eU6eo-fOSZzjNDasduxRWRklyG-ItwdxECcRZ3-GftSIIqgtadwmmYBTd9111KufpLmfAnUGTuXsvBjIZs6PQ&usqp=CAc"
+                            alt="Latest stylish casual printed sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./White casual sneakers for man.html">
+                        <div class="img3">
+                            <img
+                            src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSBXHbqrhMZYxFoTIwNM1TTWlmgdlJjXaNa5hUfHb60hX9xzqYlEgEgNqXYXt2vUZYDvwgjHCMIR9WPB0zg2RTZnCxoWBZTiVQ6nEcFwbKlQN72yoVSWzdGH6w&usqp=CAc"
+                            alt="White casual sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Listed as White & Green Trendy Lace-Up Sneakers for Men.html">
+                        <div class="img4">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSCOniS-s-8YZt7qPgZMzzpSkPo3yhEnjrK5GbFTBnmiNhWxvcbW6Z5FdtwZ8Sc0L6k4MsTYesxlEP62fbYAvjnvh39untaT96qzeFLOVbwibKsqwD6vrOJ&usqp=CAc"
+                            alt="White and green trendy lace-up sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./CAMPUS FIRST Men's Running Shoes.html">
+                        <div class="img5">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6hrhw2149m5DX7HUWKcxYmDxTZcqa3lQI8YTgbRGOiw&s=10"
+                            alt="Campus First men's running shoes">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Campus LEVEL Men's Sneakers.html">
+                        <div class="img6">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1613ThsmILXHme2rJYZTTlTQU3QP3ZvdxD47vUDaipA&s=10"
+                            alt="Campus Level men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./X XIOTA Comfortable Casual Shoes.html">
+                        <div class="img7">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvHixNa0amfPbSAOewox8LxCaFC9EKwhyWWMP-WvCWg&s=10"
+                            alt="X XIOTA comfortable casual shoes">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./corsac BLACK SHOES PREMIUM QUALITY MEN Sneakers Casuals.html">
+                        <div class="img8">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsv1LziTq7bcUPoomPu6xM1tBsFT7USz0blfAsd3Nktw&s=10"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                <div class="box">
+                    
+                    <a href="./Imperio Brown Genuine Leather High Top Boots for Men.html">
+                        <div class="img9">
+                            <img
+                            src="https://ajantashoes.com/cdn/shop/files/EG5013-Creative.jpg?v=1773637552&width=2000"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                <div class="box">
+                    
+                    <a href="./High Ankle Zip Shoes.html">
+                        <div class="img10">
+                            <img
+                            src="https://m.media-amazon.com/images/I/61WEGTHC0fL._SY695_.jpg"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+
+                <div class="box">
+                    
+                    <a href="./fashionable-sneaker-shoes.html">
+                        <div class="img1">
+                            <img
+                            src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSKH01NngcIvbHplD-xl8oUHh9udwtpq0FpleYHRuhuUn5nVze90nTA8VAosNg6XLixNn3C14pm0GmvDslyTY9zKJzh3_apZ5s7RbxudzR5bH2N1nXo9CuNRw&usqp=CAc"
+                            alt="Fashionable sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Latest New Stylish Trending THS Casual Printed Sneaker.html">
+                        <div class="img2">
+                            <img
+                            src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQbPdA0ovjl9gMULy0BVKes_BeEUU2EWqUG4eU6eo-fOSZzjNDasduxRWRklyG-ItwdxECcRZ3-GftSIIqgtadwmmYBTd9111KufpLmfAnUGTuXsvBjIZs6PQ&usqp=CAc"
+                            alt="Latest stylish casual printed sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./White casual sneakers for man.html">
+                        <div class="img3">
+                            <img
+                            src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSBXHbqrhMZYxFoTIwNM1TTWlmgdlJjXaNa5hUfHb60hX9xzqYlEgEgNqXYXt2vUZYDvwgjHCMIR9WPB0zg2RTZnCxoWBZTiVQ6nEcFwbKlQN72yoVSWzdGH6w&usqp=CAc"
+                            alt="White casual sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Listed as White & Green Trendy Lace-Up Sneakers for Men.html">
+                        <div class="img4">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSCOniS-s-8YZt7qPgZMzzpSkPo3yhEnjrK5GbFTBnmiNhWxvcbW6Z5FdtwZ8Sc0L6k4MsTYesxlEP62fbYAvjnvh39untaT96qzeFLOVbwibKsqwD6vrOJ&usqp=CAc"
+                            alt="White and green trendy lace-up sneakers for men">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./CAMPUS FIRST Men's Running Shoes.html">
+                        <div class="img5">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6hrhw2149m5DX7HUWKcxYmDxTZcqa3lQI8YTgbRGOiw&s=10"
+                            alt="Campus First men's running shoes">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./Campus LEVEL Men's Sneakers.html">
+                        <div class="img6">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1613ThsmILXHme2rJYZTTlTQU3QP3ZvdxD47vUDaipA&s=10"
+                            alt="Campus Level men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./X XIOTA Comfortable Casual Shoes.html">
+                        <div class="img7">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvHixNa0amfPbSAOewox8LxCaFC9EKwhyWWMP-WvCWg&s=10"
+                            alt="X XIOTA comfortable casual shoes">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                </div>
+                
+                <div class="box">
+                    
+                    <a href="./corsac BLACK SHOES PREMIUM QUALITY MEN Sneakers Casuals.html">
+                        <div class="img8">
+                            <img
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSsv1LziTq7bcUPoomPu6xM1tBsFT7USz0blfAsd3Nktw&s=10"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                <div class="box">
+                    
+                    <a href="./Imperio Brown Genuine Leather High Top Boots for Men.html">
+                        <div class="img9">
+                            <img
+                            src="https://ajantashoes.com/cdn/shop/files/EG5013-Creative.jpg?v=1773637552&width=2000"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                <div class="box">
+                    
+                    <a href="./High Ankle Zip Shoes.html">
+                        <div class="img10">
+                            <img
+                            src="https://m.media-amazon.com/images/I/61WEGTHC0fL._SY695_.jpg"
+                            alt="Corsac black premium quality men's sneakers">
+                        </div>
+                        <button>BUY NOW</button>
+                    </a>
+                    
+                </div>
+                
+        </section>
+        
+        <section id="about">
+            <h1 style="color: brown;">MK Shoes Shop 👟</h1>
+            
+            <h3>
+                Welcome to <strong>MK Shoes Shop</strong>, your trusted destination
+                for stylish, comfortable, and affordable footwear.
+            </h3>
+            
+            <p>
+                <strong>At MK Shoes Shop</strong>, we believe that the right pair of
+                shoes is more than just footwear — it is a part of your style and
+                personality.
+            </p>
+            
+            <p>
+                We offer a variety of shoes designed for everyday use, casual outings,
+                and different fashion preferences.
+            </p>
+            
+            <h2 style="color: brown;">Why Choose MK Shoes Shop?</h2>
+            
+            <div style="text-align: left;">
+                <ul class="about-ul">
+                    <li>Stylish and trendy footwear</li>
+                    <li>Affordable prices</li>
+                    <li>Focus on quality and comfort</li>
+                    <li>Easy-to-browse shoe collection</li>
+                    <li>Friendly customer support</li>
+                </ul>
+            </div>
+            
+            <p>
+                Our goal is to provide customers with a simple and enjoyable shopping
+                experience while offering shoes that combine
+                <strong>style, comfort, and value</strong>.
+            </p>
+        </section>
+        
+        <section id="Contact">
+            <div class="contact-box">
+                
+                <h1 style="color: red;">Visit Us</h1>
+                
+                <ul class="contact-list">
+                    
+                    <!-- Address -->
+                    <li>
+                        Address:
+                        <a href="https://www.google.com/maps/search/?api=1&query=Rojda%2C+Jaipur%2C+Rajasthan+302012" target="_blank">Rojda, Jaipur, Rajasthan – 302012</a>
+                    </li>
+                    
+                    <!-- Email -->
+                    <li>
+                        Email:
+                        <a href="mailto:mohitkumawat1311@gmail.com">
+                            mohitkumawat1311@gmail.com
+                        </a>
+                    </li>
+                    
+                    <!-- Instagram -->
+                    <li>
+                        Instagram:
+                        <a
+                        href="https://www.instagram.com/mohitkumawat1311/"target="_blank">
+                            @mohitkumawat1311
+                        </a>
+                    </li>
+                    
+                    <!-- Contact -->
+                    <li>
+                        Contact:
+                        <a href="tel:+919079020613">
+                            9079020613
+                        </a>
+                    </li>
+                </ul>
+                <h2 style="color: brown;">Thank you for choosing MK Shoes Shop! ❤️</h2>
+            </div>
+            
+            <div class="contact-box">
+                <img src="1000110920.jpg" alt="">
+            </div>
+        </section>
+    </main>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+</body>
+</html>
